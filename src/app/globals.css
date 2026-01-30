@@ -16,6 +16,7 @@
   --color-foreground: var(--foreground);
   --color-electric-purple: var(--electric-purple);
   --color-cyan: var(--cyan);
+  --color-spektr-cyan-50: #67e8f9;
 }
 
 body {

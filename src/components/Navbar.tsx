@@ -21,9 +21,7 @@ export default function Navbar() {
             <div className="max-w-[1600px] mx-auto px-6 md:px-10 py-4 flex items-center justify-between">
                 {/* Left Side - Logo */}
                 <div>
-                    <h1 className="text-xl md:text-2xl font-bold text-white tracking-tighter">
-                        micro1.
-                    </h1>
+                    <img src="/vormir-icon.png" alt="Vormir Icon" className="h-10 w-auto object-contain dark:invert" />
                 </div>
 
                 {/* Center - Navigation Links (Hidden on mobile) */}

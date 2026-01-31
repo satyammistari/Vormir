@@ -39,23 +39,24 @@ export function CTASection() {
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                             </span>
-                            Now in Beta
+                            AI-Powered Writing
                         </div>
 
                         {/* Headline */}
                         <h2 className="font-serif text-5xl md:text-7xl lg:text-8xl font-medium tracking-tight text-foreground mb-8 leading-[1.05]">
-                            Free up 4 hours <br />
-                            <span className="text-foreground/80">every single day.</span>
+                            Your words, <br />
+                            <span className="text-foreground/80">delivered perfectly.</span>
                         </h2>
 
                         {/* Description */}
                         <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mb-12 leading-relaxed">
-                            Join 500+ teams using the first AI that runs meetings autonomously. No more status updates. No more bottlenecks.
+                            Join 2,847 founders using the only AI that understands the nuance of your voice.
+                            Clean, precise, and uniquely yours.
                         </p>
 
                         {/* Button */}
                         <button className="group relative inline-flex h-14 items-center justify-center gap-3 overflow-hidden rounded-full bg-primary px-12 text-base font-medium text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:scale-105 active:scale-95 hover:ring-4 hover:ring-primary/20">
-                            <span className="relative z-10">Request Early Access</span>
+                            <span className="relative z-10">Start Typing</span>
                             <ArrowRight className="h-5 w-5 relative z-10 transition-transform duration-300 group-hover:translate-x-1" />
                         </button>
                     </div>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Serif_Ethiopic } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import "./globals.css";
+import { NoiseOverlay } from "@/components/ui/noise-overlay";
 
 const notoSerifEthiopic = Noto_Serif_Ethiopic({
   subsets: ["latin"],
@@ -20,9 +21,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className="overflow-x-hidden">
       <body
-        className={`${notoSerifEthiopic.variable} font-serif antialiased`}
+        className={`${notoSerifEthiopic.variable} font-serif antialiased overflow-x-hidden`}
       >
         <ThemeProvider
           attribute="class"
@@ -30,6 +31,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <NoiseOverlay />
           {children}
         </ThemeProvider>
       </body>

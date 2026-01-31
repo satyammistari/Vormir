@@ -50,20 +50,14 @@ export function HeroGrid({
 }: HeroGridSectionProps) {
     return (
         <section className={cn("relative min-h-[calc(630px-var(--header-height))] overflow-hidden pb-10", className)}>
-            <div className="absolute left-0 top-0 z-0 grid h-full w-full grid-cols-[clamp(28px,10vw,120px)_auto_clamp(28px,10vw,120px)] border-b border-border">
-                {/* Decorations */}
-                <div className="col-span-1 flex h-full items-center justify-center" />
-                <div className="col-span-1 flex h-full items-center justify-center border-x border-border" />
-                <div className="col-span-1 flex h-full items-center justify-center" />
-            </div>
             {/* Gradient blurs */}
-            <figure className="pointer-events-none absolute -bottom-[70%] left-1/2 z-0 block aspect-square w-[520px] -translate-x-1/2 rounded-full bg-cyan-500/40 blur-[200px]" />
+            <figure className="pointer-events-none absolute -bottom-[70%] left-1/2 z-0 block aspect-square w-[520px] -translate-x-1/2 rounded-full bg-white/20 blur-[200px]" />
             <figure className="pointer-events-none absolute left-[4vw] top-[64px] z-20 hidden aspect-square w-[32vw] rounded-full bg-white/10 opacity-50 blur-[100px] md:block" />
             <figure className="pointer-events-none absolute bottom-[-50px] right-[7vw] z-20 hidden aspect-square w-[30vw] rounded-full bg-white/10 opacity-50 blur-[100px] md:block" />
 
-            <div className="relative z-10 flex flex-col divide-y divide-border pt-[35px]">
+            <div className="relative z-10 flex flex-col pt-[35px]">
                 <div className="flex flex-col items-center justify-end">
-                    <div className="flex items-center gap-3 !border !border-b-0 border-border px-4 py-2">
+                    <div className="flex items-center gap-3 px-4 py-2">
                         {/* Avatars */}
                         <div className="flex -space-x-3">
                             {avatars.map((avatar) => (
@@ -85,23 +79,6 @@ export function HeroGrid({
                         <h2 className="text-md max-w-2xl text-pretty text-center text-muted-foreground md:text-lg">
                             {subtitle}
                         </h2>
-                    </div>
-                </div>
-                <div className="flex items-start justify-center px-8 sm:px-24">
-                    <div className="flex w-full max-w-[80vw] flex-col items-center justify-start md:!max-w-[392px]">
-                        <Button
-                            className="!h-14 flex-col items-center justify-center rounded-none !text-base flex w-full !border-x !border-y-0 border-border !bg-transparent backdrop-blur-xl transition-colors duration-150 hover:!bg-white/5 cursor-pointer"
-                            variant="outline"
-                            onClick={onPrimaryCtaClick}
-                        >
-                            {primaryCtaText}
-                        </Button>
-                        <Button
-                            className="flex w-full !border-x !border-y-0 border-border bg-gradient-to-r from-cyan-500 to-blue-500 backdrop-blur-xl transition-colors duration-150 hover:!bg-white/5 !h-14 flex-col items-center justify-center rounded-none !text-base cursor-pointer text-white"
-                            onClick={onSecondaryCtaClick}
-                        >
-                            {secondaryCtaText}
-                        </Button>
                     </div>
                 </div>
             </div>
